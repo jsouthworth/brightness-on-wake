@@ -1,0 +1,13 @@
+A simple tool to listen for sleep/wake events on DBus and send a
+message to set the screen brightness on wakeup. 
+
+For some reason my laptop, Framework 13 with "AMD Ryzen AI", sets the
+brightness to 100% on every wake from sleep. Whether this is a problem
+with that particular device or with KDE on Fedora 42 in general I do
+not know. This solves the problem either way.
+
+To install:
+go build this repo
+copy brightness-on-wake to ~/bin,
+copy brightness-on-wake.service to ~/.config/systemd/user
+systemctl --user enable brightness-on-wake.service

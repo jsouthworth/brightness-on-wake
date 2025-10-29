@@ -1,0 +1,11 @@
+[Unit]
+Description="Ensure brightness level is set after sleep"
+After=plasma-powerdevil.service
+
+[Service]
+Type=simple
+ExecStart=%h/bin/brightness-on-wake
+Slice=background.slice
+
+[Install]
+WantedBy=graphical-session.target
