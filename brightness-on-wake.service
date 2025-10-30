@@ -6,6 +6,8 @@ After=plasma-powerdevil.service
 Type=simple
 ExecStart=%h/bin/brightness-on-wake
 Slice=background.slice
+Restart=always
+RestartSec=5
 
 [Install]
 WantedBy=graphical-session.target
